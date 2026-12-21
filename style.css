@@ -302,3 +302,419 @@ footer{background:#041226;color:#d8e2ee;padding:64px 0 20px}
     height: 54px;
   }
 }
+/* =====================================
+   PRIMEPOINT REALTY
+   PREMIUM MOBILE RESPONSIVE FIX
+===================================== */
+
+/* Prevent horizontal scrolling */
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Tablet and Mobile Navigation */
+
+.nav-wrap {
+  position: relative;
+}
+
+@media (max-width: 950px) {
+
+  .nav-wrap {
+    min-height: 70px;
+  }
+
+  .menu-toggle {
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    padding: 10px 20px;
+    border: 1px solid #dfe5ec;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(7,26,53,.12);
+    z-index: 1000;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .nav a {
+    padding: 13px 0;
+    border-bottom: 1px solid #edf0f4;
+  }
+
+  .nav a:last-child {
+    border-bottom: none;
+  }
+
+  .nav a:after {
+    bottom: 5px;
+  }
+
+}
+
+/* Mobile Design */
+
+@media (max-width: 720px) {
+
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  /* Header */
+
+  .nav-wrap {
+    min-height: 66px;
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 40px;
+    height: 40px;
+  }
+
+  .brand strong {
+    font-size: 16px;
+  }
+
+  .brand small {
+    font-size: 8px;
+  }
+
+  .nav {
+    left: 0;
+    right: 0;
+    top: 100%;
+  }
+
+  /* Hero Section */
+
+  .hero {
+    padding: 42px 0 38px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 9vw, 46px);
+    line-height: 1.08;
+    letter-spacing: -1.8px;
+  }
+
+  .hero-lead {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* Hero Buttons */
+
+  .hero-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 24px 0;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    min-height: 52px;
+    font-size: 14px;
+  }
+
+  /* Hero Image */
+
+  .hero-image-frame {
+    padding: 6px;
+  }
+
+  .hero-image-frame img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+  }
+
+  .image-caption {
+    padding: 35px 12px 10px;
+  }
+
+  .image-caption span {
+    font-size: 10px;
+  }
+
+  .image-caption small {
+    font-size: 8px;
+  }
+
+  .gold-corner {
+    display: none;
+  }
+
+  /* Hero Trust */
+
+  .hero-trust {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .hero-trust div {
+    gap: 5px;
+    padding-left: 7px;
+  }
+
+  .hero-trust strong {
+    font-size: 15px;
+  }
+
+  .hero-trust span {
+    font-size: 8px;
+  }
+
+  /* Sections */
+
+  .section {
+    padding: 55px 0;
+  }
+
+  .section-head {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .section-head h2,
+  .about-copy h2 {
+    font-size: 32px;
+  }
+
+  /* Solution Cards */
+
+  .solution-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .solution-card {
+    min-height: auto;
+    padding: 23px;
+  }
+
+  /* Approach */
+
+  .band {
+    padding: 55px 0;
+  }
+
+  .band-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Services */
+
+  .service-row {
+    grid-template-columns: 32px 1fr 25px;
+    gap: 10px;
+    padding: 18px 0;
+  }
+
+  .service-row h3 {
+    font-size: 15px;
+  }
+
+  .service-row p {
+    grid-column: 2;
+    font-size: 12px;
+  }
+
+  .service-row a {
+    grid-column: 3;
+    grid-row: 1 / 3;
+  }
+
+  /* About */
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-visual {
+    min-height: 300px;
+  }
+
+  .about-card {
+    width: 88%;
+    padding: 25px;
+  }
+
+  .about-card h3 {
+    font-size: 22px;
+  }
+
+  /* Property Owners */
+
+  .owners-section {
+    padding: 55px 16px !important;
+  }
+
+  .owners-container {
+    grid-template-columns: 1fr !important;
+    gap: 28px !important;
+  }
+
+  .owners-content h2 {
+    font-size: 29px !important;
+    line-height: 1.2;
+  }
+
+  .owners-content p {
+    font-size: 14px;
+  }
+
+  .owners-form {
+    width: 100%;
+    padding: 20px !important;
+  }
+
+  .owners-form h3 {
+    font-size: 21px;
+  }
+
+  .owners-form input,
+  .owners-form select,
+  .owners-form textarea {
+    font-size: 16px;
+  }
+
+  /* Requirement Form */
+
+  .requirement-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .requirement h2 {
+    font-size: 40px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  label.full {
+    grid-column: auto;
+  }
+
+  .requirement-form {
+    padding: 20px;
+  }
+
+  /* CTA */
+
+  .cta-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+  }
+
+  .cta-inner .btn {
+    width: 100%;
+  }
+
+  .cta h2 {
+    font-size: 30px;
+  }
+
+  /* Footer */
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .footer-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  /* Floating Buttons */
+
+  .floating-contact {
+    right: 12px;
+    bottom: 18px;
+    gap: 10px;
+  }
+
+  .floating-contact a {
+    width: 48px;
+    height: 48px;
+  }
+
+  .floating-contact svg {
+    width: 25px;
+    height: 25px;
+  }
+
+}
+
+/* Small Mobile Screens */
+
+@media (max-width: 380px) {
+
+  .hero h1 {
+    font-size: 35px;
+  }
+
+  .brand strong {
+    font-size: 14px;
+  }
+
+  .hero-trust {
+    gap: 5px;
+  }
+
+  .hero-trust span {
+    font-size: 7px;
+  }
+
+  .owners-content h2 {
+    font-size: 26px !important;
+  }
+
+  .btn {
+    font-size: 12px;
+  }
+
+}
