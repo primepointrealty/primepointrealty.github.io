@@ -353,87 +353,294 @@ href="/primepoint-realty-logo.png">
     </section>
 <!-- PROPERTY OWNERS SECTION -->
 
-\<section class="owners-section" id="property-owners">
-&#x20; \<div class="owners-container">
+<section class="owners-section" id="property-owners">
 
-<div class="owners-content">
-  <span class="owners-tag">FOR PROPERTY OWNERS</span>
+  <div class="owners-container">
 
-  <h2>Have a Commercial Property to Lease?</h2>
+    <!-- LEFT CONTENT -->
 
-  <p>
-    Connect with PrimePoint Realty and showcase your
-    commercial property to leading brands, retailers,
-    warehouses and growing businesses across Maharashtra.
-  </p>
+    <div class="owners-content">
 
-  <ul>
-    <li>✓ Connect with Retail & Store Brands</li>
-    <li>✓ Warehouse & Logistics Requirements</li>
-    <li>✓ Dark Store & Quick Commerce Opportunities</li>
-    <li>✓ Professional Property Sourcing Support</li>
-    <li>✓ Maharashtra-Wide Property Network</li>
-  </ul>
+      <span class="owners-tag">FOR PROPERTY OWNERS</span>
 
-  <a href="#owner-enquiry" class="owners-btn">
-    List Your Property →
-  </a>
-</div>
+      <h2>Have a Commercial Property to Lease?</h2>
 
-<div class="owners-form" id="owner-enquiry">
-  <h3>Submit Your Property Details</h3>
-  <p>Share your property information with us.</p>
+      <p>
+        Connect with PrimePoint Realty and showcase your
+        commercial property to leading brands, retailers,
+        warehouses and growing businesses across Maharashtra.
+      </p>
 
-  <form id="ownerForm">
+      <ul>
+        <li>✓ Connect with Retail & Store Brands</li>
+        <li>✓ Warehouse & Logistics Requirements</li>
+        <li>✓ Dark Store & Quick Commerce Opportunities</li>
+        <li>✓ Professional Property Sourcing Support</li>
+        <li>✓ Maharashtra-Wide Property Network</li>
+      </ul>
 
-    <input type="text" id="ownerName"
-      placeholder="Property Owner Name" required>
+      <a href="#owner-enquiry" class="owners-btn">
+        List Your Property →
+      </a>
 
-    <input type="tel" id="ownerMobile"
-      placeholder="Mobile Number" pattern="[0-9]{10}"
-      maxlength="10" required>
+    </div>
 
-    <input type="text" id="ownerCity"
-      placeholder="City / Location" required>
+    <!-- RIGHT ENQUIRY FORM -->
 
-    <select id="ownerType" required>
-      <option value="">Select Property Type</option>
-      <option>Retail Shop</option>
-      <option>Showroom</option>
-      <option>Warehouse / Godown</option>
-      <option>Commercial Building</option>
-      <option>Office Space</option>
-      <option>Land / Plot</option>
-      <option>Other</option>
-    </select>
+    <div class="owners-form" id="owner-enquiry">
 
-    <input type="text" id="ownerArea"
-      placeholder="Carpet Area (Sq. Ft.)" required>
+      <h3>Submit Your Property Details</h3>
 
-    <input type="text" id="ownerRent"
-      placeholder="Expected Monthly Rent (₹)">
+      <p>Share your property information with us.</p>
 
-    <input type="text" id="ownerFrontage"
-      placeholder="Frontage (Feet)">
+      <form id="ownerForm">
 
-    <textarea id="ownerDetails"
-      placeholder="Additional Details / Property Address"
-      rows="3"></textarea>
+        <input
+          type="text"
+          id="ownerName"
+          placeholder="Property Owner Name"
+          required>
 
-    <button type="submit">
-      Submit Property on WhatsApp →
-    </button>
+        <input
+          type="tel"
+          id="ownerMobile"
+          placeholder="10-Digit Mobile Number"
+          pattern="[6-9][0-9]{9}"
+          maxlength="10"
+          inputmode="numeric"
+          required>
 
-  </form>
-</div>
+        <input
+          type="text"
+          id="ownerCity"
+          placeholder="City / Location"
+          required>
 
-&#x20; \</div>
-\</section>
+        <select id="ownerType" required>
 
-\<style> .owners-section {   padding: 80px 20px;   background: #f5f3ed; }  .owners-container {   max-width: 1150px;   margin: auto;   display: grid;   grid-template-columns: 1fr 1fr;   gap: 50px;   align-items: center; }  .owners-tag {   color: #b08a45;   font-weight: 700;   letter-spacing: 2px;   font-size: 13px; }  .owners-content h2 {   font-size: 38px;   color: #14243a;   margin: 18px 0; }  .owners-content p {   color: #555;   line-height: 1.8; }  .owners-content ul {   list-style: none;   padding: 0;   margin: 25px 0; }  .owners-content li {   margin-bottom: 15px;   color: #26374a; }  .owners-btn {   display: inline-block;   padding: 15px 25px;   background: #14243a;   color: white;   text-decoration: none;   border-radius: 5px;   font-weight: 600; }  .owners-form {   background: white;   padding: 30px;   border-radius: 12px;   box-shadow: 0 8px 30px rgba(0,0,0,0.08); }  .owners-form h3 {   color: #14243a;   font-size: 24px;   margin-top: 0; }  .owners-form p {   color: #777;   margin-bottom: 20px; }  .owners-form input, .owners-form select, .owners-form textarea {   width: 100%;   padding: 13px;   margin-bottom: 14px;   border: 1px solid #ddd;   border-radius: 5px;   box-sizing: border-box;   font-size: 14px; }  .owners-form button {   width: 100%;   padding: 15px;   background: #b08a45;   color: white;   border: none;   border-radius: 5px;   font-weight: 700;   cursor: pointer; }  .owners-form button\:hover {   background: #927037; }  @media(max-width: 768px) {   .owners-container {     grid-template-columns: 1fr;     gap: 30px;   }    .owners-content h2 {     font-size: 30px;   }    .owners-form {     padding: 20px;   } } \</style>
+          <option value="">Select Property Type</option>
+          <option>Retail Shop</option>
+          <option>Showroom</option>
+          <option>Warehouse / Godown</option>
+          <option>Commercial Building</option>
+          <option>Office Space</option>
+          <option>Land / Plot</option>
+          <option>Other</option>
 
-\<script> document.getElementById("ownerForm").addEventListener("submit", function(e) {   e.preventDefault();    const name = document.getElementById("ownerName").value;   const mobile = document.getElementById("ownerMobile").value;   const city = document.getElementById("ownerCity").value;   const type = document.getElementById("ownerType").value;   const area = document.getElementById("ownerArea").value;   const rent = document.getElementById("ownerRent").value;   const frontage = document.getElementById("ownerFrontage").value;   const details = document.getElementById("ownerDetails").value;    const message = \`\*NEW PROPERTY LISTING ENQUIRY\* \*PrimePoint Realty\*  Owner Name: ${name} Mobile: ${mobile} Location: ${city} Property Type: ${type} Carpet Area: ${area} Sq. Ft. Expected Rent: ${rent} Frontage: ${frontage} Additional Details: ${details}\`;    const whatsappURL =   "[https://wa.me/918855924593?text=](https://wa.me/918855924593?text=)" +   encodeURIComponent(message);    window\.open(whatsappURL, "\_blank"); }); \</script>
+        </select>
 
+        <input
+          type="number"
+          id="ownerArea"
+          placeholder="Carpet Area (Sq. Ft.)"
+          min="1"
+          required>
+
+        <input
+          type="number"
+          id="ownerRent"
+          placeholder="Expected Monthly Rent (₹)"
+          min="0">
+
+        <input
+          type="number"
+          id="ownerFrontage"
+          placeholder="Frontage (Feet)"
+          min="0">
+
+        <textarea
+          id="ownerDetails"
+          placeholder="Additional Details / Property Address"
+          rows="3">
+        </textarea>
+
+        <button type="submit">
+          Submit Property on WhatsApp →
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PROPERTY OWNERS CSS -->
+
+<style>
+
+.owners-section {
+  padding: 80px 20px;
+  background: #f5f3ed;
+}
+
+.owners-container {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.owners-tag {
+  color: #b08a45;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.owners-content h2 {
+  font-size: 38px;
+  color: #14243a;
+  margin: 18px 0;
+}
+
+.owners-content p {
+  color: #555;
+  line-height: 1.8;
+}
+
+.owners-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0;
+}
+
+.owners-content li {
+  margin-bottom: 15px;
+  color: #26374a;
+}
+
+.owners-btn {
+  display: inline-block;
+  padding: 15px 25px;
+  background: #14243a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.owners-btn:hover {
+  background: #b08a45;
+}
+
+.owners-form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+.owners-form h3 {
+  color: #14243a;
+  font-size: 24px;
+  margin-top: 0;
+}
+
+.owners-form p {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.owners-form input,
+.owners-form select,
+.owners-form textarea {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 14px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.owners-form button {
+  width: 100%;
+  padding: 15px;
+  background: #b08a45;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.owners-form button:hover {
+  background: #927037;
+}
+
+@media(max-width: 768px) {
+
+  .owners-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .owners-content h2 {
+    font-size: 30px;
+  }
+
+  .owners-form {
+    padding: 20px;
+  }
+
+}
+
+</style>
+
+
+<!-- PROPERTY OWNERS WHATSAPP SCRIPT -->
+
+<script>
+
+document.getElementById("ownerForm").addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  const name = document.getElementById("ownerName").value.trim();
+  const mobile = document.getElementById("ownerMobile").value.trim();
+  const city = document.getElementById("ownerCity").value.trim();
+  const type = document.getElementById("ownerType").value;
+  const area = document.getElementById("ownerArea").value;
+  const rent = document.getElementById("ownerRent").value || "Not specified";
+  const frontage = document.getElementById("ownerFrontage").value || "Not specified";
+  const details = document.getElementById("ownerDetails").value.trim() || "Not provided";
+
+  const message = `
+*NEW PROPERTY LISTING ENQUIRY*
+
+*PrimePoint Realty*
+
+Owner Name: ${name}
+
+Mobile: ${mobile}
+
+Location: ${city}
+
+Property Type: ${type}
+
+Carpet Area: ${area} Sq. Ft.
+
+Expected Rent: ₹${rent}
+
+Frontage: ${frontage} Feet
+
+Additional Details: ${details}
+`;
+
+  const whatsappURL =
+    "https://wa.me/918855924593?text=" +
+    encodeURIComponent(message);
+
+  window.open(whatsappURL, "_blank");
+
+});
+
+</script>
     <section class="requirement section" id="requirement">
       <div class="container requirement-grid">
 
