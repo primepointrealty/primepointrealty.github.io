@@ -1348,3 +1348,23 @@ footer {
     transform: none;
   }
 }
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .logo img {
+        width: 52px;
+        height: 52px;
+    }
+}
